@@ -1,0 +1,1 @@
+import React from 'react'; import { View, Text, Button } from 'react-native'; export default ({navigation})=> (<View><Text>Welcome to FinLynq</Text><Button title='Go to Wallet' onPress={()=>navigation.navigate('Wallet')} /></View>);
